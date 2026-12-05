@@ -11,8 +11,8 @@
     "fmt": "oxfmt"
   },
   "dependencies": {
-    "@tanstack/react-router": "^1.170.46",
-    "@tanstack/react-start": "^1.169.7",
+    "@tanstack/react-router": "^1.171.0",
+    "@tanstack/react-start": "^1.170.1",
     "@vercel/speed-insights": "^2.1.1",
     "clsx": "^2.1.1",
     "nitro": "^3.0.261103-rc",
@@ -22,7 +22,7 @@
     "simplex-noise": "^4.0.3"
   },
   "devDependencies": {
-    "@iconify/json": "^2.2.562",
+    "@iconify/json": "^2.2.566",
     "@mdx-js/react": "^3.1.1",
     "@mdx-js/rollup": "^3.1.1",
     "@shikijs/rehype": "^4.6.0",
@@ -32,9 +32,9 @@
     "@types/node": "^26.6.11",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.3.0",
-    "oxfmt": "^0.80.0",
-    "oxlint": "^1.95.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
     "oxlint-tsgolint": "^7.0.2009",
     "rehype-autolink-headings": "^7.1.0",
     "rehype-slug": "^6.0.0",
@@ -43,7 +43,7 @@
     "takumi-js": "^2.22.1",
     "typescript": "^7.0.2",
     "unplugin-icons": "^24.0.0",
-    "vite": "^8.4.0",
+    "vite": "^8.4.1",
     "vite-imagetools": "^12.0.2",
     "yaml": "^2.9.1"
   }
