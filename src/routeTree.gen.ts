@@ -14,6 +14,7 @@ import { Route as contentIndexRouteImport } from './routes/(content)/index'
 import { Route as contentBarRouteImport } from './routes/(content)/bar'
 import { Route as contentExploreRouteImport } from './routes/(content)/explore'
 import { Route as contentPhotosRouteImport } from './routes/(content)/photos'
+import { Route as contentProjectsRouteImport } from './routes/(content)/projects'
 import { Route as contentUseRouteImport } from './routes/(content)/use'
 import { Route as contentBlogIndexRouteImport } from './routes/(content)/blog/index'
 import { Route as contentBlogContentAsPagesRouteImport } from './routes/(content)/blog/content-as-pages'
@@ -41,6 +42,11 @@ const contentExploreRoute = contentExploreRouteImport.update({
 const contentPhotosRoute = contentPhotosRouteImport.update({
   id: '/photos',
   path: '/photos',
+  getParentRoute: () => contentRouteRoute,
+} as any)
+const contentProjectsRoute = contentProjectsRouteImport.update({
+  id: '/projects',
+  path: '/projects',
   getParentRoute: () => contentRouteRoute,
 } as any)
 const contentUseRoute = contentUseRouteImport.update({
@@ -71,6 +77,7 @@ export interface FileRoutesByFullPath {
   '/bar': typeof contentBarRoute
   '/explore': typeof contentExploreRoute
   '/photos': typeof contentPhotosRoute
+  '/projects': typeof contentProjectsRoute
   '/use': typeof contentUseRoute
   '/blog/content-as-pages': typeof contentBlogContentAsPagesRoute
   '/blog/i-just-wanted-to-write-in-markdown': typeof contentBlogIJustWantedToWriteInMarkdownRoute
@@ -80,6 +87,7 @@ export interface FileRoutesByTo {
   '/bar': typeof contentBarRoute
   '/explore': typeof contentExploreRoute
   '/photos': typeof contentPhotosRoute
+  '/projects': typeof contentProjectsRoute
   '/use': typeof contentUseRoute
   '/': typeof contentIndexRoute
   '/blog/content-as-pages': typeof contentBlogContentAsPagesRoute
@@ -92,6 +100,7 @@ export interface FileRoutesById {
   '/(content)/bar': typeof contentBarRoute
   '/(content)/explore': typeof contentExploreRoute
   '/(content)/photos': typeof contentPhotosRoute
+  '/(content)/projects': typeof contentProjectsRoute
   '/(content)/use': typeof contentUseRoute
   '/(content)/': typeof contentIndexRoute
   '/(content)/blog/content-as-pages': typeof contentBlogContentAsPagesRoute
@@ -105,6 +114,7 @@ export interface FileRouteTypes {
     | '/bar'
     | '/explore'
     | '/photos'
+    | '/projects'
     | '/use'
     | '/blog/content-as-pages'
     | '/blog/i-just-wanted-to-write-in-markdown'
@@ -114,6 +124,7 @@ export interface FileRouteTypes {
     | '/bar'
     | '/explore'
     | '/photos'
+    | '/projects'
     | '/use'
     | '/'
     | '/blog/content-as-pages'
@@ -125,6 +136,7 @@ export interface FileRouteTypes {
     | '/(content)/bar'
     | '/(content)/explore'
     | '/(content)/photos'
+    | '/(content)/projects'
     | '/(content)/use'
     | '/(content)/'
     | '/(content)/blog/content-as-pages'
@@ -173,6 +185,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof contentPhotosRouteImport
       parentRoute: typeof contentRouteRoute
     }
+    '/(content)/projects': {
+      id: '/(content)/projects'
+      path: '/projects'
+      fullPath: '/projects'
+      preLoaderRoute: typeof contentProjectsRouteImport
+      parentRoute: typeof contentRouteRoute
+    }
     '/(content)/use': {
       id: '/(content)/use'
       path: '/use'
@@ -208,6 +227,7 @@ interface contentRouteRouteChildren {
   contentBarRoute: typeof contentBarRoute
   contentExploreRoute: typeof contentExploreRoute
   contentPhotosRoute: typeof contentPhotosRoute
+  contentProjectsRoute: typeof contentProjectsRoute
   contentUseRoute: typeof contentUseRoute
   contentIndexRoute: typeof contentIndexRoute
   contentBlogContentAsPagesRoute: typeof contentBlogContentAsPagesRoute
@@ -219,6 +239,7 @@ const contentRouteRouteChildren: contentRouteRouteChildren = {
   contentBarRoute: contentBarRoute,
   contentExploreRoute: contentExploreRoute,
   contentPhotosRoute: contentPhotosRoute,
+  contentProjectsRoute: contentProjectsRoute,
   contentUseRoute: contentUseRoute,
   contentIndexRoute: contentIndexRoute,
   contentBlogContentAsPagesRoute: contentBlogContentAsPagesRoute,

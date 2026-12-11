@@ -36,7 +36,7 @@ export const Header = () => {
             </span>
           </Link>
 
-          <Link href="/" title="Проекты">
+          <Link href="/projects" title="Проекты">
             <span className="mobile-hidden">Проекты</span>
             <span className="mobile-only">
               <LightbulbIcon />
