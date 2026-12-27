@@ -6,7 +6,23 @@ interface Drink {
 
 export const DRINKS: Drink[] = [
   {
-    name: "Monster Juice Mango Loco",
+    name: "Monster Ultra Strawberry Dreams",
+    description: "Клубника со сливочными нотками, мягкий и вкусный",
+    photo: "/src/assets/bar/20261221_223216.jpg",
+  },
+  {
+    name: "Monster Juiced Viking Berry",
+    description: "Терпкие северные ягоды. Вкус близок к вишне или клюкве",
+    photo: "/src/assets/bar/20261215_234207.jpg",
+  },
+  {
+    name: "Monster Rio Punch",
+    description:
+      "Не плохой, но второй раз бы не взял. Он скучный.. Папайя не имеет особого вкуса, но тут хотя бы есть сливочная нотка",
+    photo: "/src/assets/bar/20261214_231543.jpg",
+  },
+  {
+    name: "Monster Juiced Mango Loco",
     description:
       "Один из моих самых любимых уже очень давно. Все началось именно с него. Красивая упаковка, яркий вкус, только хорошие воспоминания",
     photo: "/src/assets/bar/20261127_035134.jpg",
@@ -70,7 +86,7 @@ export const DRINKS: Drink[] = [
     photo: "/src/assets/bar/20261103_231256.jpg",
   },
   {
-    name: "Monster Juice Bad Apple",
+    name: "Monster Juiced Bad Apple",
     description: "Сочный, сладкий и яблочный. Это же буквально газированный сок на вкус",
     photo: "/src/assets/bar/20261103_204135.jpg",
   },
@@ -92,7 +108,7 @@ export const DRINKS: Drink[] = [
     photo: "/src/assets/bar/20261012_191652.jpg",
   },
   {
-    name: "Monster Juice Aussie Lemonade",
+    name: "Monster Juiced Aussie Lemonade",
     description:
       "Непривычный для меня, яркий лимонный вкус. Не ожидал от него чего-то удивительного, но есть в нём что-то цепляющее",
     photo: "/src/assets/bar/20260923_210000.jpg",
@@ -107,7 +123,7 @@ export const DRINKS: Drink[] = [
   {
     name: 'Monster Ultra Zero "White Monster"',
     description:
-      "Сладковатый вкус с небольшой кислинкой. Ненавязчивый, лёгкий и свежий. Особенно приятно было пить его в жару, летом... По-своему особенный и запоминающийся. Временами брал его чаще остальных",
+      "Сладковатый вкус с небольшой кислинкой. Ненавязчивый, лёгкий и свежий. Особенно приятно было пить его в жару, летом.. По-своему особенный и запоминающийся. Временами брал его чаще остальных",
     photo: "/src/assets/bar/20260816_161708.jpg",
   },
   {
